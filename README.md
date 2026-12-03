@@ -1,68 +1,150 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:22D3EE&amp;height=210&amp;section=header&amp;text=Mateo%20Rueda&amp;fontSize=54&amp;fontColor=F8FAFC&amp;fontAlignY=38&amp;desc=JAVA%20BACKEND%20%2F%20DEVOPS%20%2F%20CLOUD&amp;descAlignY=60&amp;descSize=16&amp;animation=fadeIn" alt="Mateo Rueda — Java Backend / DevOps / Cloud" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,55:19102E,100:6D28D9&height=190&section=header&text=Mateo%20Rueda&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=BUILD%20%E2%80%A2%20SECURE%20%E2%80%A2%20SCALE&descSize=17&descAlignY=65" alt="Mateo Rueda" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+backends+with+Java+%26+Spring+Boot;Exploring+microservices+%26+application+security;Growing+toward+DevOps+%26+cloud+engineering" alt="Building Java backends · Exploring microservices and security · Growing toward DevOps and cloud" />
+### Systems Engineering Student
 
-<p>
-  <b>Backend developer based in Colombia 🇨🇴</b><br/>
-  Learning how to build, secure, deploy, and operate services.
-</p>
+**Cloud Computing · Cybersecurity · DevSecOps**
 
-<a href="https://www.linkedin.com/in/mateo-rueda-castro-918418412/">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
-</a>
+Building a foundation in software engineering,  
+with a focus on secure and reliable infrastructure.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateo-rueda-castro-918418412/)
+![Location](https://img.shields.io/badge/Colombia-CO-161B22?style=flat-square)
 
 </div>
 
-/ about
-I'm Mateo, a Java backend developer growing toward DevOps and cloud engineering, with a strong interest in security.
-I learn by building real projects and understanding the decisions behind them: how services communicate, how authentication works, and what it takes to run a backend reliably.
-- Building: PixelChissServer, a collaborative microservices backend.
-- Working on: authentication flows, API design, and service integration.
-- Next focus: containers, delivery pipelines, and cloud deployments.
-/ toolkit
+<br>
+
+## 01 / About me
+
+I'm a Systems Engineering student from Colombia, with a background in backend development and software architecture, currently pursuing a career in **DevSecOps and Cloud Security**.
+
+My interests go beyond writing code. I want to understand the entire lifecycle of a system: how it is designed, developed, deployed, secured, and operated.
+
+I believe in learning through practical experience, building real solutions, and understanding the engineering decisions behind them.
+
+```yaml
+professional_profile:
+  background: Software Engineering
+  specialization_goal: DevSecOps
+  current_focus:
+    - Cloud Computing
+    - Cybersecurity
+    - Networking
+    - Infrastructure Automation
+  learning_approach: Hands-on engineering
+  open_to:
+    - Internships
+    - Junior opportunities
+    - Technical collaboration
+```
+
+## 02 / Technical foundation
+
+**Languages & backend**
+
+![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688)
+![REST API](https://img.shields.io/badge/REST_APIs-161B22?style=flat-square)
+
+**Infrastructure & tools**
+
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
+![Oracle](https://img.shields.io/badge/Oracle_Database-161B22?style=flat-square&logoColor=F80000)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square)
+
+## 03 / Current engineering projects
+
+### Halcón
+
+![Status](https://img.shields.io/badge/Status-In_Development-7C3AED?style=flat-square)
+![Repository](https://img.shields.io/badge/Repository-Private-161B22?style=flat-square)
+
+An AI-powered content automation platform designed to streamline the production and publishing of digital content.
+
+The project explores the integration of artificial intelligence, backend services, automated workflows, and containerized environments.
+
+**Engineering focus**
+
+- Backend architecture and API development.
+- Integration of AI-powered services.
+- Workflow automation.
+- Containerized development environments.
+- Secure and maintainable system design.
+
+**Stack:** Python · FastAPI · Docker
+
+---
+
+### PixelChissServer
+
+![Type](https://img.shields.io/badge/Project-Collaborative-6D28D9?style=flat-square)
+
+A collaborative backend project focused on distributed systems, service integration, and authentication.
+
+**Engineering focus**
+
+- Microservices architecture.
+- REST API design.
+- OAuth 2.0, PKCE, and JWT authentication.
+- Data persistence and service communication.
+
+**Stack:** Java · Spring Boot · PostgreSQL
+
+## 04 / Currently learning
+
+| Domain | Current focus |
+| :--- | :--- |
+| Cloud Computing | AWS fundamentals and cloud infrastructure |
+| Networking | TCP/IP, network architecture and Cisco labs |
+| Cybersecurity | Security fundamentals and network security |
+| Linux | System administration and command-line tools |
+| DevSecOps | Containers, automation and secure delivery practices |
+
+### Learning platforms
+
+![AWS](https://img.shields.io/badge/AWS_Skill_Builder-161B22?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Cisco](https://img.shields.io/badge/Cisco_Networking_Academy-161B22?style=flat-square&logo=cisco&logoColor=1BA0D7)
+
+## 05 / Engineering roadmap
+
+- [x] Backend development fundamentals
+- [x] REST APIs and relational databases
+- [x] Software architecture fundamentals
+- [ ] AWS cloud infrastructure
+- [ ] Networking and security fundamentals
+- [ ] Linux system administration
+- [ ] CI/CD pipelines
+- [ ] Identity and Access Management
+- [ ] Infrastructure as Code
+- [ ] Cloud security and observability
+
+<br>
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+### Build. Secure. Scale.
 
-</div>
+*Engineering is not just about making things work.*  
+*It's about understanding how to make them work reliably and securely.*
 
-Focus	What I'm working with
-Backend	Java · Spring Boot · REST APIs
-Data	PostgreSQL · MySQL · SQL and NoSQL persistence concepts
-Security in practice	Spring Security · OAuth 2.0 · PKCE · JWT · Refresh tokens
-Architecture in practice	Microservices · Authentication across services
+<br>
 
+[Let's connect on LinkedIn](https://www.linkedin.com/in/mateo-rueda-castro-918418412/)
 
-/ featured project
-♟️ PixelChissServer
-A collaborative backend project and my current engineering playground.
-I'm gaining hands-on experience with microservices, authentication, and data persistence while learning to make and explain architecture decisions.
-- Authentication: working on an Auth Service with Spring Security, OAuth 2.0, and PKCE.
-- Session lifecycle: implementing JWT-based access and refresh token flows.
-- Persistence: PostgreSQL for authentication data and exploration of NoSQL persistence for the Game Service.
-- Collaboration: coordinating backend changes and working with Git.
-/ learning roadmap
-Area	Next steps
-Containers	Docker · Reproducible local environments
-Delivery	CI/CD fundamentals · Automated build and test pipelines
-Cloud	Infrastructure fundamentals · Backend deployment
-Quality	JUnit · Integration testing
-Operations	Logging · Monitoring · Troubleshooting
-Security	Deeper understanding of authorization and secure service communication
-
-
-<div align="center">
-
-
-Build it. Understand it. Improve it.
-<sub>From backend code to reliable services.</sub>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:22D3EE&amp;height=100&amp;section=footer" alt="Decorative cyan wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,55:19102E,100:6D28D9&height=8&section=footer" alt="" />
 
 </div>
